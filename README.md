@@ -1,4 +1,4 @@
 # བར་དོ་ཐོས་གྲོལ
 死と再生の間を彷徨う死者のための書
 
-This book is a guide for the deceased drifting between death and reproduction. 
+This book is a guide for the deceased drifting between death and rebirth. 
