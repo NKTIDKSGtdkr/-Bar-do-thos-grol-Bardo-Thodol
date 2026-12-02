@@ -1,4 +1,4 @@
-【出典・転載元:https://archive.li/gHqG0　https://web.archive.org/web/20050129043127/https://www.tashi-verlag.de/bardo/unicode/tib_unicode.htm　https://ghostarchive.org/archive/IEvIc　https://library.bdrc.io/show/bdr:W23710?s=%2Fshow%2Fbdr%3AMW23710%3Fs%3D%252Fosearch%252Fassociated%252FWA23710%252Fsearch　　　「BUDA〈The Buddhist Digital Archives〉、旧Tashi Verlagの1985年インド・シャハダラ刊行版のデジタルテキスト公開データ）より」】
+【出典・転載元:https://archive.li/gHqG0　<br><br>https://web.archive.org/web/20050129043127/https://www.tashi-verlag.de/bardo/unicode/tib_unicode.htm<br><br>　https://ghostarchive.org/archive/IEvIc<br><br>　https://library.bdrc.io/show/bdr:W23710?s=%2Fshow%2Fbdr%3AMW23710%3Fs%3D%252Fosearch%252Fassociated%252FWA23710%252Fsearch#open-viewer<br><br>　　　「BUDA〈The Buddhist Digital Archives〉、旧Tashi Verlagの1985年インド・シャハダラ刊行版のデジタルテキスト公開データ）より」】
 
 <h1>༄༅།།ཟབ་ཆོས་ཞི་ཁྲོ་དགོངས་པ་རང་གྲོལ་ལས༎བར་དོ་ཐོས་གྲོལ་ཆེན་མོ་བཞུགས༎</h1>
 <h1>深遠なる教え〜中有【バルド】で聴いて解脱する為の指南書〜</h1>
