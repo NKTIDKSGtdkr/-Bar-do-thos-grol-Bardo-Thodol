@@ -1,4 +1,6 @@
-【出典・転載元:https://archive.li/gHqG0　<br><br>https://web.archive.org/web/20050129043127/https://www.tashi-verlag.de/bardo/unicode/tib_unicode.htm<br><br>　https://ghostarchive.org/archive/IEvIc<br><br>　https://library.bdrc.io/show/bdr:W23710?s=%2Fshow%2Fbdr%3AMW23710%3Fs%3D%252Fosearch%252Fassociated%252FWA23710%252Fsearch#open-viewer<br><br>　　　「BUDA〈The Buddhist Digital Archives〉、旧Tashi Verlagの1985年インド・シャハダラ刊行版のデジタルテキスト公開データ）より」】
+【出典・転載元:https://archive.li/gHqG0　<br><br>https://web.archive.org/web/20050129043127/https://www.tashi-verlag.de/bardo/unicode/tib_unicode.htm<br><br>　https://ghostarchive.org/archive/IEvIc<br><br>　https://library.bdrc.io/show/bdr:W23710?s=%2Fshow%2Fbdr%3AMW23710%3Fs%3D%252Fosearch%252Fassociated%252FWA23710%252Fsearch#open-viewer<br><br>　
+https://www.khabdha.org/%E0%BD%9F%E0%BD%96%E0%BC%8B%E0%BD%86%E0%BD%BC%E0%BD%A6%E0%BC%8B%E0%BD%9E%E0%BD%B2%E0%BC%8B%E0%BD%81%E0%BE%B2%E0%BD%BC%E0%BC%8B%E0%BD%91%E0%BD%82%E0%BD%BC%E0%BD%84%E0%BD%A6%E0%BC%8B%E0%BD%94%E0%BC%8B/<br><br>
+「BUDA〈The Buddhist Digital Archives〉、旧Tashi Verlagの1985年インド・シャハダラ刊行版のデジタルテキスト公開データ）より」】
 
 <h1>༄༅།།ཟབ་ཆོས་ཞི་ཁྲོ་དགོངས་པ་རང་གྲོལ་ལས༎བར་དོ་ཐོས་གྲོལ་ཆེན་མོ་བཞུགས༎</h1>
 <h1>深遠なる教え〜中有【バルド】で聴いて解脱する為の指南書〜</h1>
